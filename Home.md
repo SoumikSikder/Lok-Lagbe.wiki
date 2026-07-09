@@ -1,1 +1,1 @@
-[Software Requirements Specification (SRS)](SRS.pdf)
+Welcome to the Lok-Lagbe wiki!
