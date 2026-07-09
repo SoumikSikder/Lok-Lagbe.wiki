@@ -1,1 +1,1 @@
-[SRS](SRS.pdf)
+[Software Requirment Specification](SRS.pdf)
