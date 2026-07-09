@@ -1,5 +1,3 @@
-# Meeting Agenda 1
-
 **Date/Location:** 4 July, 2026: Discord
 
 ## Information Updates/Reminders
