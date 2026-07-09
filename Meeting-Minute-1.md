@@ -2,7 +2,7 @@
 
 - **Date:** 04 July 2026  
 - **Location:** Discord
-- **Author:"" Soumik Sikder
+- **Author:** Soumik Sikder
 ## Attendees
 
 | Initial | Name |
