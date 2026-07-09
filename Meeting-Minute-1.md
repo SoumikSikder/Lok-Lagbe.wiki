@@ -1,8 +1,8 @@
 # Meeting Minutes 1
 
-**Date:** 04 July 2026  
-**Location:** Discord
-
+- **Date:** 04 July 2026  
+- **Location:** Discord
+- **Author:"" Soumik Sikder
 ## Attendees
 
 | Initial | Name |
