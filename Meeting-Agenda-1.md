@@ -1,7 +1,8 @@
 # Meeting Agenda 1
 
-**Date/Location:** 4 July, 2026: Discord
-
+**Date:** 4 July, 2026 
+**Location:** Discord
+**Author:** Tanzid Tanim
 ## Information Updates/Reminders
 
 - The next week, we have to work on **SRS**, **coding standard**, and **documentation**.
