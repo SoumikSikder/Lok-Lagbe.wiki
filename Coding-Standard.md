@@ -1,5 +1,5 @@
 # Coding Standard for React (JavaScript)
-## Naming Conventions:
+## Naming Conventions
 ### Prop Name:
 Prop (properties) name should always use camelCase
 
@@ -31,7 +31,7 @@ Example:
 ### Class Name:
 Class names should use the PascalCase naming convention.
 
-## Indentation:
+## Indentation
 
 Each prop should be placed on its own indented line, with the closing bracket aligned to the opening tag rather than trailing the last prop
 
@@ -43,7 +43,7 @@ Example:
 
 <img width="532" height="324" alt="image" src="https://github.com/user-attachments/assets/2e39b934-83bf-4c8d-ab98-dac215dce20e" />
 
-## Reference:
+## Reference
 
 Coding standard reference guide and code snippets taken from: https://github.com/pillarstudio/standards/blob/master/reactjs-guidelines.md
 
