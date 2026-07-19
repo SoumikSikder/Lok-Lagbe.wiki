@@ -2,7 +2,7 @@
 ***
 
 
-Sphinx is an open-source documentation generator primarily used for Python projects. It converts plain text written in reStructuredText (.rst) or Markdown into professional-looking documentation in formats such as HTML, PDF, and EPUB.
+**Sphinx** is an open-source documentation generator primarily used for Python projects. It converts plain text written in reStructuredText (.rst) or Markdown into professional-looking documentation in formats such as HTML, PDF, and EPUB.
 
 # Key Features
 * Generates clean and professional documentation.
