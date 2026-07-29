@@ -1,0 +1,103 @@
+# Use Case Details
+###  Title: View Homepage
+**Actor:** Guest User, Registered User
+
+**Scenario:** 
+1. User navigates to the LokLagbe website.
+2. The system displays the homepage with all available job categories such as Electrician, Plumber, Painter, Carpenter, AC Technician, and General Labor.
+3. Guest users can view the homepage and browse job categories without logging in.
+4. The homepage prompts unauthenticated users to log in or register if they attempt to proceed beyond browsing.
+
+**Exception:**  
+1. Too many simultaneous server requests can cause server traffic and slow down the page load.
+2. Database connection failure may prevent job categories from loading.
+
+**Precondition:**
+1. User has a device with internet connectivity.
+2. User is familiar with web browsing and can interact with a website.
+
+**Postcondition:**
+1. Successful: User can view the homepage and all job categories.
+2. Unsuccessful: Due to server error the homepage fails to load. An error message is displayed and the user is asked to try again.
+3. Exception: Stay on the same page if possible.
+
+
+### Title: Register Account
+**Actor:** Guest User
+
+**Scenario:**
+1. Guest user clicks the Register option.
+2. The system displays a registration form requesting full name, email address, and password.
+3. User fills in all required fields and submits the form.
+4. The system validates the input, checks that the email is not already in use, and creates a new account.
+5. The system redirects the user to the login page upon successful registration.
+
+**Exception:**
+1. If the email address is already registered the system displays an appropriate error message.
+2. If the password does not meet the minimum length requirement the system displays a validation error.
+3. User input error such as an invalid email format must be caught and flagged before submission.
+
+**Precondition:**
+1. User has a device with internet connectivity.
+2. User is familiar with web browsing and can interact with a website.
+3. User does not already have a registered account.
+
+**Postcondition:**
+1. Successful: A new user account is created and stored in the database. User is redirected to the login page.
+2. Unsuccessful: Due to server error or validation failure the account is not created. The user sees an error message and is asked to try again.
+3. Exception: Stay on the registration page.
+
+
+### Title: Login
+**Actor:** Guest User, Registered User
+
+**Scenario:** 
+1. The system displays the login page requesting email/phone number and password.
+2. User enters valid login credentials and submits the login form.
+3. The system verifies the provided login information against database records.
+4. If the given credentials are correct, the system redirects the user to the homepage.
+5. The user maintains the session until the user explicitly logs out.
+
+**Exception:**
+1. If the email/phone number or password is incorrect, the system displays an error message indicating invalid login credentials.
+2. If the user account is not found, the system asks the user to register a new account.
+3. If the server or database connection fails, the system displays a technical error message and asks the user to try again.
+
+**Precondition:**
+1. User may or may not have a registered account in LokLagbe. 
+2. The user account must be active and not suspended by the system administrator. 
+3. The user's account credentials must already exist in the system database. 
+4. User must remember their registered login credentials.
+
+**Postcondition:**
+1. Successful: User is authenticated successfully and redirected to the homepage.
+2. Unsuccessful: User remains on the login page and receives an appropriate error message.
+3. Exception: The system maintains the current page state and allows the user to retry.
+
+
+### Title: Manage User Profile
+**Actor:** Registered User
+
+**Scenario:** 
+1. User navigates to their profile page from the navigation menu. 
+2. The system displays user information including name, contact details, address, profile image.
+2. User can click the edit button and update existing profile information or add additional details to their profile. 
+3. The system saves the updated profile information in the database.
+4. The system displays a confirmation message indicating that the profile has been updated successfully and displays updated information without a refresh.
+
+**Exception:**
+1. If required fields are left empty, the system asks the user to complete all mandatory fields.
+2. If the database update fails, the system displays an error message and the changes are not saved.
+3. If the uploaded profile image format is unsupported, the system rejects the file and asks the user to upload a valid image.
+4. The email field is locked and cannot be edited after registration.
+
+
+**Precondition:**
+1. User must be logged into the system.
+2. User must have access to the profile management option.
+3. The system database must be available.
+
+**Postcondition:**
+1. Successful: User profile information is updated successfully, stored in the database and reflected on the page immediately.
+2. Unsuccessful: Due to server error changes are not saved and user is asked to retry, while previous profile information remains unchanged.
+3. Exception: The user remains on the profile page and can attempt the update again or the system preserves the entered changes if possible.
