@@ -101,3 +101,32 @@
 1. Successful: User profile information is updated successfully, stored in the database and reflected on the page immediately.
 2. Unsuccessful: Due to server error changes are not saved and user is asked to retry, while previous profile information remains unchanged.
 3. Exception: The user remains on the profile page and can attempt the update again or the system preserves the entered changes if possible.
+
+
+### Title: Manage Labor Listings
+**Actor:** System Administrator
+
+**Scenario:** 
+1. The system displays the list of all labor profiles with relevant information such as name, category, skills, availability, status, and contact details. 
+2. The administrator can add a new labor listing, update an existing labor listing, or remove a labor listing from the system. 
+3. The administrator enters or modifies the required labor information and submits the changes. 
+4. The system validates the entered information and updates the database accordingly. 
+5. The system displays a confirmation message indicating that the labor listing has been managed successfully. 
+
+
+**Exception:**
+1. If required fields are left empty, the system asks the user to complete all mandatory fields.
+2. If the database update fails, the system displays an error message and the changes are not saved.
+3. If the uploaded profile image format is unsupported, the system rejects the file and asks the user to upload a valid image.
+4. The email field is locked and cannot be edited after registration.
+
+
+**Precondition:**
+1. User must be logged into the system.
+2. User must have access to the profile management option.
+3. The system database must be available.
+
+**Postcondition:**
+1. Successful: User profile information is updated successfully, stored in the database and reflected on the page immediately.
+2. Unsuccessful: Due to server error changes are not saved and user is asked to retry, while previous profile information remains unchanged.
+3. Exception: The user remains on the profile page and can attempt the update again or the system preserves the entered changes if possible.
