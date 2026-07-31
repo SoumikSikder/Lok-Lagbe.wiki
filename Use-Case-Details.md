@@ -130,3 +130,59 @@
 1. Successful: User profile information is updated successfully, stored in the database and reflected on the page immediately.
 2. Unsuccessful: Due to server error changes are not saved and user is asked to retry, while previous profile information remains unchanged.
 3. Exception: The user remains on the profile page and can attempt the update again or the system preserves the entered changes if possible.
+
+
+### Title: Edit System Database
+**Actor:** Administrator
+
+**Scenario:** 
+1. The system displays the database management page with available system records.
+2. The administrator selects the record that needs to be edited.
+3. The system displays the selected record and its current information.
+4. The administrator updates the required information and submits the changes.
+5. The system validates the updated information and saves the changes to the system database.
+6. The system displays a confirmation message indicating that the database record has been updated successfully.
+
+**Exception:**
+1. If required fields are left empty, the system asks the administrator to complete all mandatory fields.
+2. If the selected record cannot be found, the system displays an error message and refreshes the database records.
+3. If the database update fails, the system displays an error message and the changes are not saved.
+4. If the updated information violates system constraints (such as duplicate unique values), the system notifies the administrator and requests valid information.
+5. If the server or database connection fails, the system displays a technical error message and asks the administrator to try again.
+
+**Precondition:**
+1. Administrator must be logged into the system. 
+2. Administrator account must have permission to edit system database records. 
+3. The system database must be available. 
+4. The selected database record must exist. 
+
+**Postcondition:**
+1. Successful: The selected database record is updated successfully and the changes are stored in the database.
+2. Unsuccessful: The database record remains unchanged if the update fails.
+3. Exception: The administrator remains on the database management page and can attempt the update again.
+
+
+### Title: View Labor Listings
+**Actor:** Registered User
+
+**Scenario:** 
+1. User logs into the system and selects view labor listings.
+2. The system displays labor listing page with a search bar option.
+3. User can scroll and see all the available labors.
+4. User can search labor using the search bar option by location, type of work, rating, review and wage per hour.
+5. User can filter labor type using the dropdown.
+6. User can view the information of a selected labor.
+
+**Exception:**
+1. Required page not found.
+2. No database connection.
+
+**Precondition:**
+1. User must have a registered account. 
+2. User must be logged into the system.
+
+**Postcondition:**
+1. Successful: Show labor list successfully. 
+2. Unsuccessful: Due to server or database error the same page does not show the list of labors and shows an error message.
+3. Exception: Stay in the same page and ask user to retry if possible.
+
