@@ -174,8 +174,8 @@
 6. User can view the information of a selected labor.
 
 **Exception:**
-1. Required page not found.
-2. No database connection.
+1. If the search input contains invalid characters the system ignores them and performs the search on valid input only.
+2. Server failure during search may prevent results from updating. An error message is displayed.
 
 **Precondition:**
 1. User must have a registered account. 
@@ -185,4 +185,34 @@
 1. Successful: Show labor list successfully. 
 2. Unsuccessful: Due to server or database error the same page does not show the list of labors and shows an error message.
 3. Exception: Stay in the same page and ask user to retry if possible.
+
+
+### Title: Hire Labors
+**Actor:** Registered User
+
+**Scenario:** 
+1. User selects the labor they like from the list.
+2. The system shows the profile of the selected labor.
+3. User can click the hire button to hire the selected labor.
+4. User can make payment via online payment gateways or choose to proceed with cash after service. 
+5. User can choose to give a tip. 
+6. User completes payment.
+7. Upon successful payment the hiring record is saved to the database and linked to the user's account.
+8. The system shows a confirmation message.
+9. User can leave ratings and write a review.
+
+**Exception:**
+1. If the user is not logged in and attempts to hire they are redirected to the login page.
+2. If payment fails the hiring record is not saved, the user is shown an error message with an option to retry.
+3. Server failure during confirmation may prevent the hiring request from being submitted.
+
+**Precondition:**
+1. User must have a registered account.
+2. User must be logged in.
+3. At least one labor listing is available.
+
+**Postcondition:**
+1. Successful: Hiring request is confirmed and payment is processed. The hiring record is saved to the database.
+2. Unsuccessful: Due to payment failure or server error the hiring is not completed. The user sees an error message and can retry.
+3. Exception: Return the user to the laborer's profile page.
 
