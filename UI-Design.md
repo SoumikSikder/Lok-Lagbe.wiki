@@ -19,8 +19,10 @@
 # This is for the admin who can edit the database and manage labor listing
 
 ## Manage Labor Listing by Admin
-<img width="1000" height="1300" alt="manage_labor_listings_admin_sketch" src="https://github.com/user-attachments/assets/332b20e1-3561-491b-9699-525423eb0191" />
+<img width="1000" height="1300" alt="manage_labor_listings_admin_sketch (1)" src="https://github.com/user-attachments/assets/f35d6b22-42ed-436f-99f6-9b789513d2af" />
+
 
 ## Edit System Database by Admin
-<img width="1000" height="1300" alt="manage_labor_listings_admin_sketch" src="https://github.com/user-attachments/assets/3bdc0b7c-a824-4661-9443-6f07c60cf8fc" />
+<img width="1000" height="1300" alt="edit_system_database_admin_sketch" src="https://github.com/user-attachments/assets/e61fd2b7-d8ae-4cfa-85d0-deedabac2c92" />
+
 
