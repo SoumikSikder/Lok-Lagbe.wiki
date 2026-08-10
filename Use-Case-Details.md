@@ -216,3 +216,73 @@
 2. Unsuccessful: Due to payment failure or server error the hiring is not completed. The user sees an error message and can retry.
 3. Exception: Return the user to the laborer's profile page.
 
+
+### Title: Search and Filter Laborers
+
+**Actor:** Registered User
+
+**Scenario:**
+
+1. User logs into the LokLagbe system.
+2. User navigates to the labor listings page.
+3. The system displays all available labor listings along with the search and filter options.
+4. User enters a laborer name or skill keyword into the search bar.
+5. User can filter laborers based on job category and minimum rating.
+6. The system dynamically updates the displayed labor listings based on the search and filter criteria.
+7. User can view the relevant laborers matching the applied search or filter criteria.
+8. If no laborers match the selected criteria, the system displays an appropriate message asking the user to adjust the search or filters.
+
+**Exception:**
+
+1. If the search input is invalid, the system displays an appropriate validation message.
+2. If the server or database connection fails, the system displays an error message and asks the user to try again.
+3. If no laborers match the search or filter criteria, the system displays an appropriate "No results found" message.
+
+**Precondition:**
+
+1. User must have a registered account.
+2. User must be logged into the system.
+3. Labor listings must be available in the system.
+4. The system database must be available.
+
+**Postcondition:**
+
+1. **Successful:** The system displays laborers matching the user's search or filter criteria.
+2. **Unsuccessful:** If the search or filtering operation fails, the system displays an appropriate error message.
+3. **Exception:** The user remains on the labor listings page and can modify the search or filter criteria and try again.
+
+### Title: View Hiring History
+
+**Actor:** Registered User
+
+**Scenario:**
+
+1. User logs into the LokLagbe system.
+2. User navigates to the hiring history option from their profile or navigation menu.
+3. The system retrieves the user's previous hiring records from the database.
+4. The system displays the hiring records in reverse chronological order, with the most recent hiring displayed first.
+5. Each hiring record displays the laborer's name, job category, hiring date, base amount paid, and tip amount if applicable.
+6. The system displays the rating submitted by the user for each hiring transaction, if available.
+7. User can review their previous hiring transactions and identify laborers they have hired before.
+8. If the user has no previous hiring records, the system displays an appropriate empty-state message.
+
+**Exception:**
+
+1. If the user is not logged in, the system redirects the user to the login page.
+2. If the database connection fails, the system displays an error message and asks the user to try again.
+3. If a hiring record cannot be retrieved, the system displays an appropriate error message.
+4. The system must not display another user's hiring history.
+
+**Precondition:**
+
+1. User must have a registered account.
+2. User must be logged into the system.
+3. The system database must be available.
+
+**Postcondition:**
+
+1. **Successful:** The user's previous hiring records are displayed successfully.
+2. **Unsuccessful:** If the records cannot be retrieved, the system displays an appropriate error message.
+3. **Exception:** The user remains on the hiring history page and can attempt to load the records again.
+
+
