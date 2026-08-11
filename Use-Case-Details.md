@@ -217,7 +217,7 @@
 3. Exception: Return the user to the laborer's profile page.
 
 
-### Title: Search and Filter Laborers
+### Title: Manage Favorite Laborers
 
 **Actor:** Registered User
 
@@ -225,31 +225,38 @@
 
 1. User logs into the LokLagbe system.
 2. User navigates to the labor listings page.
-3. The system displays all available labor listings along with the search and filter options.
-4. User enters a laborer name or skill keyword into the search bar.
-5. User can filter laborers based on job category and minimum rating.
-6. The system dynamically updates the displayed labor listings based on the search and filter criteria.
-7. User can view the relevant laborers matching the applied search or filter criteria.
-8. If no laborers match the selected criteria, the system displays an appropriate message asking the user to adjust the search or filters.
+3. The system displays available labor listings.
+4. User selects a laborer they want to save as a favorite.
+5. User clicks the "Add to Favorites" option.
+6. The system saves the selected laborer to the user's favorite list.
+7. The system displays a confirmation message indicating that the laborer has been added to favorites.
+8. User can navigate to the "Favorite Laborers" section from their profile or navigation menu.
+9. The system displays the list of laborers saved by the user.
+10. User can select a favorite laborer to view their information.
+11. User can remove a laborer from the favorite list.
+12. The system removes the selected laborer from the user's favorite list and displays a confirmation message.
 
 **Exception:**
 
-1. If the search input is invalid, the system displays an appropriate validation message.
-2. If the server or database connection fails, the system displays an error message and asks the user to try again.
-3. If no laborers match the search or filter criteria, the system displays an appropriate "No results found" message.
+1. If the user is not logged in, the system redirects the user to the login page.
+2. If the selected laborer does not exist, the system displays an appropriate error message.
+3. If the laborer is already in the user's favorite list, the system prevents duplicate entries and informs the user.
+4. If the database update fails while adding or removing a favorite, the system displays an error message and the changes are not saved.
+5. If the favorite laborer list cannot be retrieved, the system displays an error message and asks the user to try again.
 
 **Precondition:**
 
 1. User must have a registered account.
 2. User must be logged into the system.
-3. Labor listings must be available in the system.
+3. At least one labor listing must be available.
 4. The system database must be available.
 
 **Postcondition:**
 
-1. **Successful:** The system displays laborers matching the user's search or filter criteria.
-2. **Unsuccessful:** If the search or filtering operation fails, the system displays an appropriate error message.
-3. **Exception:** The user remains on the labor listings page and can modify the search or filter criteria and try again.
+1. **Successful:** The selected laborer is added to or removed from the user's favorite list successfully.
+2. **Unsuccessful:** If the operation fails, the favorite list remains unchanged and an appropriate error message is displayed.
+3. **Exception:** The user remains on the current page and can retry the operation.
+
 
 ### Title: View Hiring History
 
